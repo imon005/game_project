@@ -1,0 +1,1 @@
+This is a console-based Minesweeper game developed in C using DSA concepts like arrays and recursion. The player uncovers cells on a grid while avoiding hidden bombs, with automatic expansion for empty cells and support for flagging suspected bomb locations.
